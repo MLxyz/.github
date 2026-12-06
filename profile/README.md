@@ -30,6 +30,12 @@ A free macOS menu bar app that mounts [rclone](https://rclone.org) remotes as
 Finder volumes. No licence key, no telemetry, no kernel extension.
 `brew install --cask mlaify/tap/grrclone`
 
+**[openlens-fw](https://github.com/mlaify/openlens-fw)**\
+Open-source, hardened replacement firmware for the Anpviz IPC-D240W-S camera
+(SigmaStar Ifado). RTSP/RTSPS, ONVIF, an HTTPS web UI, signed updates, no shared
+credentials, and network daemons off root.
+[Docs](https://docs.mlaify.io/openlens-fw/). Not affiliated with or endorsed by Anpviz.
+
 ## Principles
 
 - **Privacy by default.** No telemetry, no phone-home, nothing collected that isn't needed.
